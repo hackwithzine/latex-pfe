@@ -1,9 +1,0 @@
-\contentsline {section}{\numberline {1}Introduction}{3}{}%
-\contentsline {section}{\numberline {2}Chapitre 2 : Recherche avancée de documents et de données}{4}{}%
-\contentsline {subsection}{\numberline {2.1}Recherche de PDF et de publications scientifiques:}{4}{}%
-\contentsline {subsection}{\numberline {2.2}Google Scholar et bases de données:}{4}{}%
-\contentsline {subsection}{\numberline {2.3}Recherche de données publiques:}{4}{}%
-\contentsline {section}{\numberline {3}Recherche inversée et vérification des contenus}{5}{}%
-\contentsline {subsection}{\numberline {3.1}Google Lens et TinEye}{5}{}%
-\contentsline {subsection}{\numberline {3.2}Recherche de l'origine des images}{5}{}%
-\contentsline {subsection}{\numberline {3.3}Vérification des informations visuelles}{5}{}%
