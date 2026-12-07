@@ -113,7 +113,77 @@
 
 
 	   % Chapitre 3
-
+		
+		\section{Recherche inversée et vérification des contenus}
+		
+		\begin{frame}{Google Lens et TinEye}
+			\subsection{Google Lens et TinEye}
+			\begin{columns}[T]
+				\begin{column}{0.48\textwidth}
+					\begin{block}{Google Lens}
+						\begin{itemize}
+							\item Reconnaissance visuelle par \textbf{intelligence artificielle} (objets, lieux, bâtiments, produits, textes).
+							\item Très efficace en recadrant une zone précise.
+							\item \textit{Limite :} affiche souvent des résultats similaires ou récents plutôt que la source la plus ancienne.
+						\end{itemize}
+					\end{block}
+				\end{column}
+				
+				\begin{column}{0.48\textwidth}
+					\begin{exampleblock}{TinEye}
+						\begin{itemize}
+							\item Correspondance d'\textbf{empreintes numériques} (occurrences exactes ou modifiées).
+							\item Tri possible par \textbf{date d'indexation la plus ancienne} ou par taille.
+							\item \textit{Limite :} restreint aux pages présentes dans sa propre base de données.
+						\end{itemize}
+					\end{exampleblock}
+				\end{column}
+			\end{columns}
+		\end{frame}
+		
+		\begin{frame}{Recherche de l'origine des images}
+			\subsection{Recherche de l'origine des images}
+			\textit{Croiser plusieurs indices pour remonter vers la source primaire (photographe, agence, média ou publication initiale) :}
+			\vspace{0.2cm}
+			
+			\begin{block}{Les 4 étapes clés}
+				\begin{enumerate}
+					\item \textbf{Isoler le cadre original :} Recadrer les bords noirs, captures d'écran, bandeaux textuels ou superpositions.
+					\item \textbf{Croiser plusieurs moteurs :} Soumettre l'image à Google Lens et TinEye pour comparer les dates et pages d'apparition.
+					\item \textbf{Repérer la première occurrence :} Trier par ancienneté et vérifier si l'image existait avant l'événement.
+					\item \textbf{Remonter à la source primaire :} Identifier l'auteur, l'agence photo, le compte officiel ou le reportage initial.
+				\end{enumerate}
+			\end{block}
+		\end{frame}
+		
+		\begin{frame}{Vérification des informations visuelles}
+			\subsection{Vérification des informations visuelles}
+			\begin{alertblock}{Décontextualisation et manipulation}
+				Une image authentique peut illustrer un récit faux, tout comme une image truquée ou générée par IA peut appuyer un fait réel.
+			\end{alertblock}
+			
+			\vspace{0.2cm}
+			
+			\begin{columns}[T]
+				\begin{column}{0.48\textwidth}
+					\begin{block}{Contexte \& Cohérence}
+						\begin{itemize}
+							\item \textbf{Contexte et date :} lieu, saison, météo, vêtements, véhicules, plaques d'immatriculation.
+							\item \textbf{Cohérence physique :} ombres, reflets, perspectives, bords de détourage, proportions.
+						\end{itemize}
+					\end{block}
+				\end{column}
+				
+				\begin{column}{0.48\textwidth}
+					\begin{exampleblock}{Indices techniques \& Faits}
+						\begin{itemize}
+							\item \textbf{Montage ou IA :} motifs répétés, textes déformés, mains/visages incohérents, métadonnées EXIF.
+							\item \textbf{Recoupement factuel :} confirmation par médias fiables et autres angles de vue.
+						\end{itemize}
+					\end{exampleblock}
+				\end{column}
+			\end{columns}
+		\end{frame}
 
 
 		% Chapitre 4
