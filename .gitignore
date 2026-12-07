@@ -1,4 +1,8 @@
 
-/rapport/*
+rapport/*
 
-!/rapport/main.tex
+!rapport/main.tex
+
+
+presentation/*
+!presentation/main.tex
