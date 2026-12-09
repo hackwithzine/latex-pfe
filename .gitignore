@@ -2,7 +2,11 @@
 rapport/*
 
 !rapport/main.tex
+!rapport/main.pdf
+
+
 
 
 presentation/*
 !presentation/main.tex
+!presentation/main.pdf
